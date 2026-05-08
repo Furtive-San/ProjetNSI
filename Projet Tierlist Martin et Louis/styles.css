@@ -1,0 +1,146 @@
+body {
+font-family: Arial;
+text-align: center;
+background-color: rgba(3, 1, 0, 0.836);
+}
+
+
+.tier {
+display: flex;
+margin: 0px;
+padding: 0px;
+border: 1px solid black;
+background-color: rgba(7, 7, 4, 0.452);
+min-height: 60px;
+flex-wrap: wrap;
+}
+
+.boxs {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(243, 86, 86);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+.boxa {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(255, 156, 64);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+.boxb {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(242, 255, 66);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+.boxc {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(65, 255, 112);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+.boxd {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(62, 226, 255);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+
+.boxe {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(51, 67, 209);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+
+.boxf {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(185, 34, 255);
+min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+
+.boxpavel {
+display: flex;
+margin: 0px;
+padding: 10px;
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(170, 69, 1);
+ min-height: 60px;
+min-width: 100px;
+justify-content: center;
+align-items: center;
+}
+
+
+.label {
+width: 50px;
+font-weight: bold;
+}
+
+.pin {
+width: 150px;
+size: 150px;
+margin: auto;
+padding: 20px;
+font-weight: bold;
+color: white;
+}
+
+.items {
+margin-top: 20px;
+border: 2px dashed black;
+padding: 10px;
+display: flex;
+flex-wrap: wrap;
+cursor: grab;             
+}
+
+.item img {
+    width: 120px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
